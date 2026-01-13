@@ -1,0 +1,7 @@
+pymupdf
+chromadb
+transformers
+torch
+requests
+numpy
+python-dotenv
